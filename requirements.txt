@@ -1,0 +1,14 @@
+bandit==1.9.4
+black==26.10.1
+fastapi
+flake8==7.5.0
+joblib
+jupyter
+matplotlib
+mlflow
+numpy
+pandas
+prefect==3.9.5
+pytest==9.2.0
+scikit-learn
+uvicorn

@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.joblib
+*.log
+.pytest_cache/
